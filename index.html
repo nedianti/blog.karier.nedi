@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karir Detik - Portal Karir Terpercaya</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white">
+            <div class="container">
+                <a class="navbar-brand" href="#home">
+                    <div class="brand-logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>KarirDetik</span>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">Beranda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#jobs">Lowongan</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#tips">Tips</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Kontak</a>
+                        </li>
+                        <li class="nav-item">
+                            <button class="btn btn-primary btn-sm ms-2" onclick="showLoginModal()">Login</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <div class="badge-custom mb-3">
+                            <i class="fas fa-star me-2"></i>
+                            #1 Platform Karir Indonesia
+                        </div>
+                        <h1 class="hero-title">
+                            Temukan <span class="text-gradient">Karir Impian</span> 
+                            <br>Kamu di Sini!
+                        </h1>
+                        <p class="hero-subtitle">
+                            Platform terpercaya dengan 10,000+ lowongan kerja terbaru 
+                            dan tips karir dari para expert. Mulai perjalanan karir kamu sekarang!
+                        </p>
+                        <div class="search-container">
+                            <div class="search-box">
+                                <div class="search-input-group">
+                                    <i class="fas fa-search search-icon"></i>
+                                    <input type="text" class="search-input" placeholder="Cari posisi, perusahaan, atau skill...">
+                                    <button class="search-btn">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="search-suggestions">
+                                <span class="suggestion-tag">Frontend Developer</span>
+                                <span class="suggestion-tag">UI/UX Designer</span>
+                                <span class="suggestion-tag">Digital Marketing</span>
+                                <span class="suggestion-tag">Data Analyst</span>
+                            </div>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">10K+</div>
+                                <div class="stat-label">Lowongan Aktif</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Perusahaan</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">50K+</div>
+                                <div class="stat-label">Kandidat Sukses</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <div class="floating-card card-1">
+                            <div class="card-content">
+                                <div class="card-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <div class="card-text">
+                                    <h6>Frontend Dev</h6>
+                                    <p>Remote • Rp 8-15jt</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-card card-2">
+                            <div class="card-content">
+                                <div class="card-icon">
+                                    <i class="fas fa-palette"></i>
+                                </div>
+                                <div class="card-text">
+                                    <h6>UI/UX Designer</h6>
+                                    <p>Jakarta • Rp 6-12jt</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floating-card card-3">
+                            <div class="card-content">
+                                <div class="card-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <div class="card-text">
+                                    <h6>Data Analyst</h6>
+                                    <p>Bandung • Rp 7-13jt</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Jobs -->
+    <section id="jobs" class="featured-jobs py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">🔥 Lowongan Terbaru</h2>
+                <p class="section-subtitle">Posisi-posisi hot yang sedang trending di industri</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="job-card featured">
+                        <div class="job-badge">HOT</div>
+                        <div class="job-header">
+                            <div class="company-logo">
+                                <i class="fab fa-google"></i>
+                            </div>
+                            <div class="job-info">
+                                <h5 class="job-title">Senior Frontend Developer</h5>
+                                <p class="job-company">Google Indonesia</p>
+                            </div>
+                        </div>
+                        <div class="job-details">
+                            <div class="job-meta">
+                                <span class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i> Jakarta
+                                </span>
+                                <span class="job-type">Full-time</span>
+                            </div>
+                            <div class="job-salary">Rp 15.000.000 - 25.000.000</div>
+                            <div class="job-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">TypeScript</span>
+                                <span class="tag">Next.js</span>
+                            </div>
+                        </div>
+                        <div class="job-footer">
+                            <div class="job-stats">
+                                <span><i class="fas fa-eye"></i> 1.2k views</span>
+                                <span><i class="fas fa-heart"></i> 89 likes</span>
+                            </div>
+                            <button class="btn btn-primary btn-sm">Apply Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="job-card">
+                        <div class="job-header">
+                            <div class="company-logo">
+                                <i class="fab fa-meta"></i>
+                            </div>
+                            <div class="job-info">
+                                <h5 class="job-title">UI/UX Designer</h5>
+                                <p class="job-company">Meta</p>
+                            </div>
+                        </div>
+                        <div class="job-details">
+                            <div class="job-meta">
+                                <span class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i> Remote
+                                </span>
+                                <span class="job-type">Contract</span>
+                            </div>
+                            <div class="job-salary">Rp 12.000.000 - 20.000.000</div>
+                            <div class="job-tags">
+                                <span class="tag">Figma</span>
+                                <span class="tag">Adobe XD</span>
+                                <span class="tag">Prototyping</span>
+                            </div>
+                        </div>
+                        <div class="job-footer">
+                            <div class="job-stats">
+                                <span><i class="fas fa-eye"></i> 890 views</span>
+                                <span><i class="fas fa-heart"></i> 67 likes</span>
+                            </div>
+                            <button class="btn btn-outline-primary btn-sm">Apply Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="job-card">
+                        <div class="job-header">
+                            <div class="company-logo">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="job-info">
+                                <h5 class="job-title">Digital Marketing Specialist</h5>
+                                <p class="job-company">Tokopedia</p>
+                            </div>
+                        </div>
+                        <div class="job-details">
+                            <div class="job-meta">
+                                <span class="job-location">
+                                    <i class="fas fa-map-marker-alt"></i> Jakarta
+                                </span>
+                                <span class="job-type">Full-time</span>
+                            </div>
+                            <div class="job-salary">Rp 8.000.000 - 15.000.000</div>
+                            <div class="job-tags">
+                                <span class="tag">Social Media</span>
+                                <span class="tag">SEO</span>
+                                <span class="tag">Google Ads</span>
+                            </div>
+                        </div>
+                        <div class="job-footer">
+                            <div class="job-stats">
+                                <span><i class="fas fa-eye"></i> 756 views</span>
+                                <span><i class="fas fa-heart"></i> 45 likes</span>
+                            </div>
+                            <button class="btn btn-outline-primary btn-sm">Apply Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <button class="btn btn-outline-primary btn-lg">
+                    Lihat Semua Lowongan <i class="fas fa-arrow-right ms-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Tips -->
+    <section id="tips" class="career-tips py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">💡 Tips & Insights</h2>
+                <p class="section-subtitle">Tips jitu dari para expert untuk boost karir kamu</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="tip-card">
+                        <div class="tip-image">
+                            <div class="tip-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                        </div>
+                        <div class="tip-content">
+                            <div class="tip-category">Interview Tips</div>
+                            <h5>5 Rahasia Sukses Interview Kerja</h5>
+                            <p>Pelajari cara mempersiapkan diri untuk interview kerja yang sukses dengan tips-tips praktis dari para ahli.</p>
+                            <div class="tip-meta">
+                                <span class="tip-author">
+                                    <i class="fas fa-user"></i> Sarah Johnson
+                                </span>
+                                <span class="tip-date">2 hari lalu</span>
+                            </div>
+                            <a href="#" class="btn btn-sm btn-primary">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="tip-card">
+                        <div class="tip-image">
+                            <div class="tip-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                        </div>
+                        <div class="tip-content">
+                            <div class="tip-category">Personal Branding</div>
+                            <h5>Membangun Personal Branding yang Kuat</h5>
+                            <p>Ketahui cara membangun personal branding yang kuat untuk meningkatkan peluang karir Anda.</p>
+                            <div class="tip-meta">
+                                <span class="tip-author">
+                                    <i class="fas fa-user"></i> Michael Chen
+                                </span>
+                                <span class="tip-date">1 minggu lalu</span>
+                            </div>
+                            <a href="#" class="btn btn-sm btn-primary">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="tip-card">
+                        <div class="tip-image">
+                            <div class="tip-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                        </div>
+                        <div class="tip-content">
+                            <div class="tip-category">Tech Skills</div>
+                            <h5>Skill Tech yang Paling Dicari 2024</h5>
+                            <p>Update skill tech terbaru yang paling dicari perusahaan di tahun 2024.</p>
+                            <div class="tip-meta">
+                                <span class="tip-author">
+                                    <i class="fas fa-user"></i> Alex Rodriguez
+                                </span>
+                                <span class="tip-date">3 hari lalu</span>
+                            </div>
+                            <a href="#" class="btn btn-sm btn-primary">Baca Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5 bg-light">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">📞 Hubungi Kami</h2>
+                <p class="section-subtitle">Ada pertanyaan? Tim kami siap membantu Anda</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="contact-card">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="contact-info">
+                                    <h5>Informasi Kontak</h5>
+                                    <div class="contact-item">
+                                        <i class="fas fa-phone"></i>
+                                        <div>
+                                            <strong>Telepon</strong>
+                                            <p>+62 21 1234 5678</p>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-envelope"></i>
+                                        <div>
+                                            <strong>Email</strong>
+                                            <p>info@karirdetik.com</p>
+                                        </div>
+                                    </div>
+                                    <div class="contact-item">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <div>
+                                            <strong>Alamat</strong>
+                                            <p>Jl. Sudirman No. 123<br>Jakarta Selatan 12190</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <form class="contact-form">
+                                    <div class="mb-3">
+                                        <input type="text" class="form-control" placeholder="Nama Lengkap" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="email" class="form-control" placeholder="Email" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="text" class="form-control" placeholder="Subjek">
+                                    </div>
+                                    <div class="mb-3">
+                                        <textarea class="form-control" rows="4" placeholder="Pesan Anda" required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100">Kirim Pesan</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="cta-content text-center">
+                <h2 class="cta-title">Siap Memulai Perjalanan Karir?</h2>
+                <p class="cta-subtitle">Bergabunglah dengan ribuan profesional yang sudah menemukan karir impian mereka</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-lg me-3">
+                        <i class="fas fa-rocket me-2"></i>Mulai Sekarang
+                    </button>
+                    <button class="btn btn-outline-light btn-lg">
+                        <i class="fas fa-play me-2"></i>Lihat Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="footer-brand">
+                        <div class="brand-logo">
+                            <i class="fas fa-rocket"></i>
+                            <span>KarirDetik</span>
+                        </div>
+                        <p>Platform terpercaya untuk mencari lowongan kerja dan tips karir terbaru.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6>Perusahaan</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Tentang Kami</a></li>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6>Kandidat</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Cari Lowongan</a></li>
+                        <li><a href="#">Tips Karir</a></li>
+                        <li><a href="#">Buat CV</a></li>
+                        <li><a href="#">Event</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6>Perusahaan</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Pasang Lowongan</a></li>
+                        <li><a href="#">Cari Kandidat</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Enterprise</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6>Support</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 KarirDetik. All rights reserved.</p>
+                    <p class="mb-0">&copy; NediantiRellya</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Made with <i class="fas fa-heart text-danger"></i> in Indonesia</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Login ke Akun Anda</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Masukkan email Anda">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" class="form-control" placeholder="Masukkan password Anda">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input">
+                            <label class="form-check-label">Ingat saya</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Login</button>
+                    </form>
+                    <div class="text-center mt-3">
+                        <p>Belum punya akun? <a href="#" class="text-primary">Daftar sekarang</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Smooth scrolling untuk navbar links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 80; // Account for fixed header
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Update active nav link
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                }
+            });
+        });
+
+        // Update active nav link on scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Show login modal
+        function showLoginModal() {
+            const modal = new bootstrap.Modal(document.getElementById('loginModal'));
+            modal.show();
+        }
+
+        // Search functionality
+        document.querySelector('.search-btn').addEventListener('click', function() {
+            const searchTerm = document.querySelector('.search-input').value;
+            if (searchTerm.trim()) {
+                alert('Mencari: ' + searchTerm);
+                // Here you can add actual search functionality
+            }
+        });
+
+        // Search on Enter key
+        document.querySelector('.search-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                document.querySelector('.search-btn').click();
+            }
+        });
+
+        // Job application buttons
+        document.querySelectorAll('.job-card .btn').forEach(button => {
+            button.addEventListener('click', function() {
+                alert('Fitur apply akan segera tersedia!');
+            });
+        });
+
+        // Contact form
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Pesan berhasil dikirim! Tim kami akan segera menghubungi Anda.');
+            this.reset();
+        });
+
+        // CTA buttons
+        document.querySelectorAll('.cta-buttons .btn').forEach(button => {
+            button.addEventListener('click', function() {
+                if (this.textContent.includes('Mulai Sekarang')) {
+                    document.querySelector('#jobs').scrollIntoView({ behavior: 'smooth' });
+                } else {
+                    alert('Demo akan segera tersedia!');
+                }
+            });
+        });
+
+        // Add loading animation to buttons
+        document.querySelectorAll('button[type="submit"]').forEach(button => {
+            button.addEventListener('click', function() {
+                const originalText = this.innerHTML;
+                this.innerHTML = '<span class="loading"></span> Memproses...';
+                this.disabled = true;
+                
+                setTimeout(() => {
+                    this.innerHTML = originalText;
+                    this.disabled = false;
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
